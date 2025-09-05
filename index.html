@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="no">
+
+<!-- Innlevering for Obligatorisk oppgave n1  -->
+
+  <head>
+    <title>Ho</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+
+  <body>
+    <header>
+     <nav>
+       Navigasjons Meny 
+       <!-- vet ikke hvar kanpenes skule ha gjortn men de holder som "place-holder" -->
+         <button type="button" style="margin-left: 10px; padding: 5px 10px;">
+            Meny n1
+          </button>
+
+          <button type="button" style="margin-left: 10px; padding: 5px 10px;">
+            Meny n2
+          </button>
+        
+        </nav>
+    
+
+    </header>
+
+    <main>
+
+      <!-- top seksjon holding bilde. Bilder burde vere dynamisk med jeg finer det ikke ut, so sat bilde tile 300 manuelt, det wil irke for mobile mend ser dorlig ut på støre skjermer   -->
+      <section id="part1-home-page-main-section">
+        <div class="container">
+          <img src="./image/probilde.png" alt="profilebilde med en kort introducksjons text" width="350">
+        </div>
+        <hr />
+      </section>
+
+      <!-- Flexboxen holde felre porjekter beskriverlser i boxer oganiser atter grid -->
+      <section id="part2-home-page-main-section">
+        <h4>Kurs og Prosjekter her har vært med på</h4>
+      
+        <div class="project-list">
+          <!-- Project beskrivelse går her, leget en  -->
+          <div class="project">
+            <h4>Prosjekt n1</h4>
+            <p>prosjeckt beskrivels</p>
+          </div>
+
+          <div class="project-list">
+            <!-- Project beskrivelse går her, leget en  -->
+            <div class="project">
+              <h4>Prosjekt n2</h4>
+              <p>prosjeckt beskrivels</p>
+            </div>
+      
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- Flex container for contact info "href"-elemente er sat opp men refererer til ingen ting siden jeg ikke wil sete in ekte informasjon enda -->
+    <footer>
+      
+      <section id="part3-home-page-contact-section"> 
+        <hr />
+        <h3>Contact Informasjon</h3>
+
+        <div>
+          <div>
+            <p> <a href="tel:real number">totaly real number</a></p>
+          </div>
+          <div>
+            <p> <a href="real-email.com">Real-Eamil@me.com</a></p>
+          </div>  
+        </div> 
+
+      </section>
+
+    </footer>
+
+  </body>
+
+</html>
